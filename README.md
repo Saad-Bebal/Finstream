@@ -4,6 +4,12 @@
 
 FinStream demonstrates how transaction batches move through a reliable local analytics pipeline: deterministic synthetic data generation, validation, deduplication, incremental ingestion, quarantine, SQL aggregation, and reconciliation reporting. The source records represent fictional USD transactions only, not real people, accounts, merchants, or payment credentials.
 
+## Verified result preview
+
+![Chart of real synthetic batch results](docs/images/verified-synthetic-results.png)
+
+This data-driven visualization was generated directly from the committed, verified [JSON metrics](example_output/metrics.json) and [daily category CSV](example_output/daily_category.csv), not a fabricated dashboard or transaction screenshot. The actual standalone report is [dashboard.html](example_output/dashboard.html).
+
 ## Architecture
 
 ```
