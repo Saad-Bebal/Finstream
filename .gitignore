@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# FinStream generated synthetic data and local outputs
+__pycache__/
+*.pyc
+data/
+output/
+*.sqlite
+*.db

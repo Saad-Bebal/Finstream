@@ -1,0 +1,11 @@
+{
+  "batches": 2,
+  "received": 2008,
+  "accepted": 2000,
+  "duplicate": 2,
+  "rejected": 6,
+  "transaction_count": 2000,
+  "settled_cents": 91945923,
+  "declined_count": 120,
+  "reconciled": true
+}
